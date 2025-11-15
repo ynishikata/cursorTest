@@ -34,12 +34,7 @@ Thumbs.db
 
 # Certificate files and private keys (SECURITY: Never commit these!)
 # Exclude certificate and key files (but not README.md)
-mqtt-broker/certs/*.pem
-mqtt-broker/certs/*.key
-mqtt-broker/certs/*.csr
-mqtt-broker/certs/*.srl
-mqtt-broker/certs/*.crt
-mqtt-broker/certs/*.cert
+mqtt-broker/certs/*
 
 # Log files
 *.log
