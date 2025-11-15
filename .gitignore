@@ -1,0 +1,47 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+# Binary executables in root directory (if built with go build)
+# Note: These patterns only match files, not directories
+# If you build binaries, they will be in root, so exclude them
+# But mqtt-client/ and mqtt-broker/ directories should be tracked
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Dependency directories
+vendor/
+
+# Go workspace file
+go.work
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Certificate files and private keys (SECURITY: Never commit these!)
+# Exclude certificate and key files (but not README.md)
+mqtt-broker/certs/*.pem
+mqtt-broker/certs/*.key
+mqtt-broker/certs/*.csr
+mqtt-broker/certs/*.srl
+mqtt-broker/certs/*.crt
+mqtt-broker/certs/*.cert
+
+# Log files
+*.log
+/tmp/
+
